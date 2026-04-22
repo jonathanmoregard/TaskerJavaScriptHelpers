@@ -4,7 +4,7 @@
     "date-fns": "^2.0.0",
     "event-stream": "^4.0.1",
     "glob": "^7.1.6",
-    "gulp": "4.x",
+    "gulp": "5.x",
     "gulp-eslint": "6.x",
     "gulp-strip-comments": "2.x",
     "gulp-strip-debug": "^3.0.0",
